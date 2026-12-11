@@ -141,6 +141,7 @@ button{font-family:inherit;cursor:pointer}
       <button class="tbtn" id="btnLoad">读档</button>
       <button class="tbtn" id="btnRestart">重开</button>
       <button class="tbtn" id="btnEndings">结局图鉴</button>
+      <button class="tbtn" id="btnSpec" title="在 GitHub 仓库查看制作说明">制作说明</button>
     </div>
   </div>
 
@@ -843,6 +844,7 @@ document.getElementById('btnLoad').onclick=()=>{
 document.getElementById('btnRestart').onclick=()=>{
   if(confirm('确定重新开始？当前进度将遗失。')){S=fresh();mode='play';resetEndingView();rollMonth();render()}
 };
+document.getElementById('btnSpec').onclick=()=>window.open('https://github.com/0305Fang/0305Fang.github.io/blob/main/%E5%AE%A3%E5%92%8C%E8%BF%9B%E5%A3%AB_%E5%88%B6%E4%BD%9C%E8%AF%B4%E6%98%8E.docx','_blank');
 
 /* ============ 启动 ============ */
 S=fresh();rollMonth();render();
